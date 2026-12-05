@@ -1,0 +1,2 @@
+# whale_girl_sft_sharegpt
+whale_girl_sft_sharegpt/鲸鱼娘人设模型微调数据
